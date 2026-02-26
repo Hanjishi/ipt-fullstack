@@ -5,7 +5,7 @@ function ProductTable({ products, handleEdit, handleDelete }) {
     <table border="2" cellPadding="10">
       <thead>
         <tr>
-          <th>ID</th> {/* Added ID column */}
+          <th>ID</th>
           <th>Name</th>
           <th>Price</th>
           <th>Stock</th>
@@ -15,7 +15,7 @@ function ProductTable({ products, handleEdit, handleDelete }) {
       <tbody border="2" cellPadding="10">
         {products.map(p => (
           <tr key={p.id}>
-            <td>{p.id}</td> {/* Display ID */}
+            <td>{p.id}</td>
             <td>{p.name}</td>
             <td>₱{p.price}</td>
             <td>{p.stock}</td>

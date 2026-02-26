@@ -10,7 +10,7 @@
 
 .App {
   text-align: center;
-  background-color: var(--cream); /* cream background */
+  background-color: var(--cream);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -22,7 +22,7 @@
 }
 
 .App-header {
-  background-color: var(--primary-green); /* primary green header */
+  background-color: var(--primary-green);
   width: 100%;
   padding: 20px;
   border-radius: 8px;
@@ -50,7 +50,7 @@ button.primary {
 }
 
 button.primary:hover {
-  background-color: #6fa466; /* slightly darker hover */
+  background-color: #6fa466;
 }
 
 button.secondary {
@@ -61,7 +61,7 @@ button.secondary {
 }
 
 button.secondary:hover {
-  background-color: #91b877; /* slightly darker hover */
+  background-color: #91b877;
 }
 
 input {
