@@ -1,0 +1,102 @@
+:root {
+  --primary-green: #84B179;
+  --secondary-green: #A2CB8B;
+  --cream: #FFFBF1;
+  --white: #ffffff;
+  --gray: #f4f4f4;
+  --dark-gray: #282c34;
+  --red: #f44336;
+}
+
+.App {
+  text-align: center;
+  background-color: var(--cream); /* cream background */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: var(--dark-gray);
+}
+
+.App-header {
+  background-color: var(--primary-green); /* primary green header */
+  width: 100%;
+  padding: 20px;
+  border-radius: 8px;
+  color: var(--white);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+  color: var(--dark-gray);
+}
+
+button {
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+button.primary {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 6px 12px;
+  font-weight: bold;
+}
+
+button.primary:hover {
+  background-color: #6fa466; /* slightly darker hover */
+}
+
+button.secondary {
+  background-color: var(--secondary-green);
+  color: var(--dark-gray);
+  padding: 6px 12px;
+  font-weight: bold;
+}
+
+button.secondary:hover {
+  background-color: #91b877; /* slightly darker hover */
+}
+
+input {
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--primary-green);
+  box-shadow: 0 0 5px rgba(132, 177, 121, 0.5);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 10px;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+tr:nth-child(even) {
+  background-color: var(--secondary-green);
+}
+
+tr:hover {
+  background-color: #d2e4d0;
+}

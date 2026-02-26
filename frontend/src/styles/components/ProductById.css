@@ -1,0 +1,54 @@
+/* styles/components/ProductById.css */
+
+.fetch-section {
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.fetch-section h3 {
+  color: var(--dark-gray);
+  margin-bottom: 10px;
+}
+
+.fetch-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.fetch-input input {
+  padding: 6px 10px;
+  width: 120px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.fetch-input input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  box-shadow: 0 0 5px rgba(132, 177, 121, 0.4);
+}
+
+.fetch-input button {
+  padding: 6px 12px;
+  background-color: var(--primary-green);
+  color: var(--white);
+  font-weight: bold;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.fetch-input button:hover {
+  background-color: #6fa466;
+}
+
+.selected-product {
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 4px;
+  background-color: var(--secondary-green);
+}
